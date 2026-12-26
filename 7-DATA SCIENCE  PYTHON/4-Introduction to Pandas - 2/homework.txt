@@ -1,0 +1,79 @@
+Additional Practice
+
+Practice 1: Conditional Selection and Column Extraction
+
+Task:
+
+From the Titanic dataset:
+
+Get the Name and Fare of all passengers whose Age is between 20 and 40.
+
+Get PassengerId, Name, and Pclass of passengers who paid Fare > 100.
+
+Extract Name of passengers who survived (Survived == 1) and are in 3rd class.
+
+Practice 2: Slicing and Value Assignment
+
+Task:
+
+Replace the first 5 passenger names with "Test Passenger".
+
+Change the Fare of rows 10–15 to 999.
+
+Verify the changes by printing the modified rows.
+
+Practice 3: Create Derived Columns
+
+Task:
+
+Create a new column FarePerPerson = Fare / (Siblings/Spouses Aboard + 1).
+
+Create another column AgeGroup:
+
+Child if Age < 12
+
+Teen if Age 12–18
+
+Adult if Age > 18
+
+Count how many passengers are in each AgeGroup.
+
+Practice 4: Grouping and Aggregation
+
+Task:
+
+Get average Age and average Fare grouped by Sex.
+
+Find mean Fare for each combination of Sex and Pclass.
+
+Count the number of survivors per Pclass (Survived == 1).
+
+Find the maximum Age in each Pclass and Sex combination.
+
+Practice 5: Sorting and Text Operations
+
+Concept Focus: Sorting, string operations
+
+Task:
+
+Sort the dataset by:
+
+Pclass ascending, then Fare descending.
+
+Print top 10 passengers.
+
+Convert the Name column to lowercase and create a new column NameLower.
+
+Extract the surname from the Name column (split by comma) into a new column Surname.
+
+Create a short gender column Sex_short:
+
+"M" for male
+
+"F" for female
+
+Count how many unique surnames exist in the dataset.
+
+
+Class Activity for TeachersAssignment
+Please submit the code to be done and explained during the session. Please find the dataset link in the lesson description.

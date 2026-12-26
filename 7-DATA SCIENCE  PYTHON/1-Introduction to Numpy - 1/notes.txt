@@ -1,0 +1,105 @@
+JL5000 - Introduction to Numpy - 1
+
+What is Numpy ? Why Numpy ?
+Numpy vs Lists, Advantages of Numpy over Lists
+Basic Numpy Operations
+Lesson Plan
+
+Training Video
+
+Slides for Reference
+
+Additional Practice
+
+Practice 1: List vs NumPy Array Comparison
+
+Objective: Understand why NumPy arrays are preferred for numerical computation.
+
+Task:
+
+Create a Python list and a NumPy array with numbers from 1 to 10.
+
+Multiply both by 2.
+
+Observe and write down the difference in output.
+
+Try adding two lists vs adding two NumPy arrays.
+
+Practice 2: Shape Detective 🕵️
+
+Objective: Practice .shape, .ndim, .size, and .nbytes.
+
+Task:
+
+Create the following arrays:
+
+np.zeros((4,5))
+
+np.ones((3,3))
+
+np.arange(20).reshape(4,5)
+
+For each array, print:
+
+Number of dimensions
+
+Shape
+
+Total elements
+
+Memory usage
+
+Which array uses the most memory? Why?
+
+ 
+
+Practice 3: Reshape Challenge 🔁
+
+Objective: Understand reshaping rules and valid dimensions.
+
+Task:
+
+Create a linear array of 24 elements.
+
+Reshape it into all possible valid 2D shapes.
+
+Print each reshaped array.
+
+Hint:
+Possible pairs → (1,24), (2,12), (3,8), (4,6), (6,4), (8,3), (12,2), (24,1)
+
+ 
+
+Practice 4: Random Data Analyzer 🎲
+
+Objective: Work with random arrays and sorting.
+
+Task:
+
+Generate a random array of 10 numbers between 1 and 50.
+
+Find:
+
+Maximum value
+
+Minimum value
+
+Sorted array
+
+Reshape the array into a 2×5 matrix.
+
+Sort each row independently.
+
+Practice 5: Mini Matrix Puzzle 🧩 (Challenge)
+
+Objective: Combine multiple NumPy concepts.
+
+Task:
+
+Create a 4×4 matrix using np.arange.
+
+Replace all even numbers with 0.
+
+Replace all odd numbers with 1.
+
+Count how many 1s and 0s are present.

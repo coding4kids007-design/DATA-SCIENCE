@@ -1,0 +1,110 @@
+Additional Practice
+
+Practice 1: Iris Species Explorer
+
+Dataset: Iris
+Link:
+https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv
+
+🎯 Objective
+
+Build a 4-plot dashboard to understand Iris species differences.
+
+Tasks:
+
+Create a 2×2 subplot dashboard:
+Scatter: Petal Length vs Petal Width (color = species)
+Scatter: Sepal Length vs Sepal Width (color = species)
+Histogram: Sepal Width distribution (color = species)
+Use a common title: “Iris Species Visual Analysis Dashboard.”
+Ensure legends do not overlap.
+ 
+
+Practice 2: Wine Quality Insights
+
+Dataset: Wine Quality (Red)
+Link:
+https://raw.githubusercontent.com/aniruddhachoudhury/Red-Wine-Quality/refs/heads/master/winequality-red.csv 
+
+🎯 Objective
+
+Analyze how chemical properties affect wine quality.
+
+Tasks:
+
+Create a 3-plot horizontal dashboard:
+
+Histogram: Alcohol content (colored by quality)
+Scatter: Alcohol vs Density (size = sulphates, color = quality)
+Add:
+
+Shared theme
+Dashboard title
+
+
+
+Practice 3: Housing Market Overview
+
+Dataset: California Housing
+Link:
+https://raw.githubusercontent.com/ageron/handson-ml/master/datasets/housing/housing.csv
+
+🎯 Objective
+
+Understand pricing trends and geography.
+
+Tasks:
+
+Create a 2×2 dashboard:
+
+Scatter: Median Income vs Median House Value
+Histogram: Housing Median Age
+Scatter: Longitude vs Latitude (color = Median House Value)
+Challenge Add-On:
+Limit data to rows where median_house_value < 500000
+
+ 
+
+Practice 4: World Population & Growth
+
+Dataset: World Population
+Link:
+https://raw.githubusercontent.com/datasets/population/master/data/population.csv
+
+🎯 Objective
+
+Compare population sizes and trends.
+
+Tasks:
+
+Filter for the top 10 populated countries (2020) and create:
+
+Bar Chart: Country vs Population
+Pie Chart: Population share by country
+Line Chart: Population growth (2000–2020) for top 3 countries
+Arrange in a dashboard layout with a single title.
+
+ 
+
+Practice 5: Automobile Performance Dashboard
+
+Dataset: MPG Dataset
+Link:
+https://raw.githubusercontent.com/mwaskom/seaborn-data/master/mpg.csv
+
+🎯 Objective
+
+Analyze how engine characteristics affect mileage.
+
+Tasks:
+
+Create a 4-plot dashboard:
+
+Scatter: Horsepower vs MPG (color = origin)
+Histogram: Weight distribution
+Scatter: Acceleration vs MPG (size = horsepower)
+Add:
+
+Hover data (name, model_year)
+Consistent color theme
+

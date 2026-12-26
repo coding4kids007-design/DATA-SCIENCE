@@ -1,0 +1,114 @@
+Additional Practice:
+
+Practice 1: Feature Removal Impact Test
+
+Focus: Importance of features
+
+Task:
+
+Train the model four times, each time dropping ONE feature:
+
+Drop sepal_length
+
+Drop sepal_width
+
+Drop petal_length
+
+Drop petal_width
+
+Record accuracy for each case.
+
+Identify:
+
+Which feature removal hurts accuracy the most?
+
+Learning Outcome:
+Shows that not all features are equally important.
+
+ 
+
+Practice 2: Shuffle & Relearn Experiment
+
+Focus: Data randomness & consistency
+
+Task:
+
+Shuffle the dataset using sample(frac=1).
+
+Train the model 3 different times using different random_state values.
+
+Record accuracy each time.
+
+Observe:
+
+Does accuracy change slightly or remain stable?
+
+ 
+
+Practice 3: Class Balance Investigation
+
+Focus: Dataset understanding
+
+Task:
+
+Count how many samples exist for:
+
+Setosa
+
+Versicolor
+
+Virginica
+
+Plot a bar graph showing class distribution.
+
+Answer:
+
+Is the dataset balanced?
+
+Learning Outcome:
+Teaches why class balance matters.
+
+Practice 4: Correct vs Wrong Prediction Visualizer
+
+Focus: Model evaluation
+
+Task:
+
+Compare predictions with actual values.
+
+Create a new column:
+
+CorrectPrediction → True / False
+
+Plot:
+
+Scatter plot of petal length vs petal width
+
+Color points:
+
+Green → correct
+
+Red → incorrect
+
+ 
+
+Practice 5: New Flower Prediction Tool
+
+Focus: Practical usage
+
+Task:
+
+Take user input for:
+
+Sepal length
+
+Sepal width
+
+Petal length
+
+Petal width
+
+Predict the species using the trained model.
+
+Print the predicted flower name.
+ 

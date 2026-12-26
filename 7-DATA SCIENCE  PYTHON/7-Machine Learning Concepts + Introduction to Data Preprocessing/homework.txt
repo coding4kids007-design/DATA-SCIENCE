@@ -1,0 +1,93 @@
+Additional Practice
+
+Practice 1: Titanic Dataset – Missing Data & Encoding
+
+Dataset: Titanic Survival Dataset
+
+🔗 Download links:
+
+Kaggle (most popular):
+https://www.kaggle.com/c/titanic/data
+Direct CSV (education-friendly mirror):
+https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv
+📁 File name: titanic.csv
+
+Tasks Recap:
+
+Handle missing Age (mean)
+Handle missing Embarked (most frequent)
+Encode Sex, Embarked
+Separate X and y = Survived
+Practice 2: Iris Dataset – Feature Cleaning & Scaling
+
+Dataset: Iris Flower Dataset
+
+🔗 Download links:
+
+UCI Machine Learning Repository (official):
+https://archive.ics.uci.edu/ml/datasets/iris
+Direct CSV (ready to use):
+https://raw.githubusercontent.com/uiuc-cse/data-fa14/gh-pages/data/iris.csv
+📁 File name: iris.csv
+
+Tasks Recap:
+
+Encode Species
+Apply StandardScaler
+Compare statistics before & after scaling
+ Practice 3: Mall Customers Dataset – Cleaning & Transformation
+
+Dataset: Mall Customers Segmentation
+
+🔗 Download links:
+
+Kaggle:
+https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python
+Direct CSV mirror:
+https://raw.githubusercontent.com/mwaskom/seaborn-data/master/mall_customers.csv
+📁 File name: Mall_Customers.csv
+
+Tasks Recap:
+
+Drop CustomerID
+Rename columns
+Encode Gender
+Scale numerical features
+🏠 Practice 4: House Prices Dataset – Advanced Missing Data Handling
+
+Dataset: House Prices (Regression Dataset)
+
+🔗 Download links:
+
+Kaggle (industry standard):
+https://www.kaggle.com/c/house-prices-advanced-regression-techniques/data
+Simplified CSV for practice:
+https://raw.githubusercontent.com/ageron/handson-ml/master/datasets/housing/housing.csv
+📁 File name: housing.csv or train.csv
+
+Tasks Recap:
+
+Separate numerical & categorical columns
+Apply different missing value strategies
+OneHotEncode categories
+Train-test split
+ 
+
+🦠 Practice 5: COVID-19 Dataset – Real-World Data Cleaning
+
+Dataset: COVID-19 Global Data
+
+🔗 Download links:
+
+Johns Hopkins University (official):
+https://github.com/CSSEGISandData/COVID-19
+Direct CSV (cleaned snapshot):
+https://raw.githubusercontent.com/datasets/covid-19/main/data/countries-aggregated.csv
+📁 File name: countries-aggregated.csv
+
+Tasks Recap:
+
+Handle missing numerical values
+Convert date column
+Drop irrelevant columns
+Prepare ML-ready dataset

@@ -1,0 +1,124 @@
+Additional Practice
+
+Practice 1: Multi-Line Mathematical Visualizer (Medium)
+
+Concepts: line plot, labels, legend, axis control, numpy range
+
+Task:
+
+Use numpy.arange() to generate x values from -5 to 5 with step 0.1
+
+Plot the following on the same graph:
+
+y = x
+
+y = x²
+
+y = x³
+
+Apply:
+
+Different line styles for each graph
+
+Axis limits from -10 to 10
+
+Title and legend
+
+Challenge Add-on:
+Increase line width for the cubic graph only.
+
+ 
+
+Practice 2: Dynamic Linear Equation Plotter
+
+Task:
+
+Ask the user to enter values for m and c
+
+Plot the line y = mx + c for x values from -20 to 20
+
+Add:
+
+X and Y axis lines
+
+Grid
+
+Legend showing the equation
+
+Challenge Add-on:
+Plot two lines on the same graph using two different (m, c) inputs.
+
+ 
+
+Practice 3: Passenger Class Distribution 
+
+Task:
+
+Load the Titanic dataset
+
+Count passengers in each Pclass
+
+Plot a bar graph with:
+
+Passenger Class on X-axis
+
+Passenger Count on Y-axis
+
+Add title and axis labels
+
+Challenge Add-on:
+Change bar positions manually using numeric x-coordinates instead of categories.
+
+ 
+
+Practice 4: Survival Comparison by Gender 
+
+Task:
+
+Group Titanic data by Sex
+
+Count:
+
+Survivors (Survived = 1)
+
+Non-survivors (Survived = 0)
+
+Plot two bars per gender:
+
+One for survival
+
+One did not survive
+
+Challenge Add-on:
+Ensure bars do not overlap by adjusting x positions.
+
+Practice 5: Fare Trend by Passenger Index 
+
+Concepts: sorting, slicing, plotting real data
+
+Task:
+
+Sort the Titanic passengers by Fare in ascending order
+
+Select the top 30 fares
+
+Plot:
+
+X-axis → passenger index (0–29)
+
+Y-axis → fare value
+
+Add:
+
+Title
+
+Axis labels
+
+Line width formatting
+
+Challenge Add-on:
+Plot the same graph twice:
+
+One with a dashed line
+
+One with a solid line

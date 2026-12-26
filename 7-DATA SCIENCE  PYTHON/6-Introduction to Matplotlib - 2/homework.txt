@@ -1,0 +1,125 @@
+Additional Practice
+
+Practice 1: Traffic Density Analysis (Bar + Line)
+
+Real-Life Context: City traffic planning
+
+Task:
+
+Create data for traffic count at different hours of the day.
+
+Plot:
+
+Bar graph → Number of vehicles per hour
+
+Line graph → Trend of traffic growth
+
+Add labels, title, and legend.
+
+Bonus Challenge:
+
+Highlight the peak traffic hour using annotation.
+
+Practice 2: Student Marks Distribution (Histogram)
+
+Real-Life Context: School performance analysis
+
+Task:
+
+Generate marks of 50 students (0–100).
+
+Plot a histogram with appropriate bins:
+
+0–30
+
+31–50
+
+51–70
+
+71–90
+
+91–100
+
+Label grade ranges clearly.
+
+Bonus Challenge:
+
+Print the number of students scoring above 75.
+
+Practice 3: Fitness Tracker Dashboard (Scatter + Line)
+
+Real-Life Context: Health & fitness
+
+Task:
+
+Days on x-axis (1–30)
+
+Steps taken on the y-axis
+
+Plot:
+
+Line graph → daily steps
+
+Scatter plot → highlight days above 10,000 steps
+
+Add legend, grid, title.
+
+Bonus Challenge:
+
+Calculate and plot the average steps line.
+
+Practice 4: Monthly Household Expense Breakdown (Pie Chart)
+
+Real-Life Context: Personal finance
+
+Task:
+
+Create monthly expenses:
+
+Rent
+
+Food
+
+Transport
+
+Entertainment
+
+Savings
+
+Plot a pie chart with:
+
+Custom colors
+
+Shadow
+
+Start angle
+
+Show percentage contribution.
+
+Bonus Challenge:
+
+Identify and print the highest expense category.
+
+Practice 5: Study vs Leisure Time Over a Week (Stack Plot)
+
+Task:
+
+Track hours for 7 days:
+
+Study
+
+School
+
+Sleep
+
+Leisure
+
+Create a stack plot
+
+Use dummy plots to generate a legend
+
+Label axes and title
+
+Bonus Challenge:
+
+Print the activity that consumes the maximum time weekly.

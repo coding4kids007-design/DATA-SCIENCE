@@ -1,0 +1,112 @@
+Additional Practice
+
+Practice 1: Single-Country Time Series Analysis 
+
+Task:
+
+Ask the user to input a country name.
+
+Filter the dataset for that country.
+
+Convert Date_reported to datetime.
+
+Plot:
+
+Line chart of Cumulative cases
+
+Line chart of Cumulative deaths
+
+ 
+
+Practice 2: New Cases vs New Deaths Trend 
+
+Task:
+
+Choose any ONE country.
+
+Create a dual-line graph showing:
+
+New_cases
+
+New_deaths
+
+Add:
+
+Proper legends
+
+Titles
+
+Axis labels
+
+Challenge Add-on:
+
+Use rolling average (7-day) for smoother curves.
+
+ 
+
+Practice 3: Compare Two Countries Over Time (Medium → Challenging)
+
+Task:
+
+Take two countries (e.g., India vs USA).
+
+Group data by Date_reported.
+
+Plot Cumulative cases of both countries on the same graph.
+
+Use different colors and legends.
+
+Bonus:
+
+Normalize data using population (optional discussion).
+
+Practice 4: Multi-Plot Country Dashboard 
+
+Task:
+Create a 2×2 dashboard for ONE country showing:
+
+Cumulative cases (line)
+
+Cumulative deaths (line)
+
+Daily new cases (area plot)
+
+Daily new deaths (area plot)
+
+Rules:
+
+Use make_subplots
+
+All plots must share the same date axis
+
+Concepts Used:
+
+Dashboards
+
+Subplots
+
+Consistent time axes
+
+Practice 5: WHO Region Time-Series Dashboard (Advanced)
+
+Task:
+
+Group data by:
+
+WHO_region
+
+Date_reported
+
+For any one WHO region, plot:
+
+Cumulative cases over time
+
+Daily new cases over time
+
+Create a stacked area chart showing contribution of top 5 countries in that region.
+
+Advanced Thinking:
+
+Which country drives most of the trend?
+
+Identify peaks and waves.

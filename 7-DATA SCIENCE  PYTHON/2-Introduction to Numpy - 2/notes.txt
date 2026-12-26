@@ -1,0 +1,105 @@
+JL5001 - Introduction to Numpy - 2
+
+Array Slicing and Conditional Slicing in Numpy
+Applying mathematical functions on Numpy array, Comparision with Lists on function application
+Writing custom functions and applying it to numpy array
+Lesson Plan
+
+Class Activity
+
+Slides for Reference
+
+Additional Practice
+
+Practice 1: Slicing Explorer
+
+Task:
+
+Create a NumPy array from 1 to 20.
+
+Print:
+
+First 5 elements
+
+Last 5 elements
+
+Every 3rd element
+
+The array in reverse order
+
+Explain what each slice is doing.
+
+ 
+
+Practice 2: Matrix Slicing Challenge
+
+Task:
+
+Create a 7 × 7 matrix using the np.arange function.
+
+Extract:
+
+The middle 3 × 3 matrix
+
+The first row
+
+The last column
+
+Print each result with a label.
+
+ 
+
+Practice 3: Conditional Selection Lab
+
+Focus: Boolean indexing
+
+Task:
+
+Create a NumPy array from 1 to 15.
+
+Select and print:
+
+All values less than 8
+
+All values greater than or equal to 10
+
+All odd numbers
+
+Count how many values satisfy each condition.
+
+ 
+
+Practice 4: Vectorized Operations vs Loops
+
+Task:
+
+Create a Python list and a NumPy array with values 1–10.
+
+Add 5 to every element:
+
+Using a for loop (list)
+
+Using a single NumPy statement
+
+Multiply the NumPy array by 3.
+
+Subtract 2 from the NumPy array.
+
+ 
+
+Practice 5: Matrix Operations Puzzle (Challenge)
+
+Task:
+
+Create two 3 × 3 matrices using np.arange.
+
+Perform:
+
+Element-wise multiplication
+
+Matrix multiplication (correct way)
+
+Print both results.
+
+Explain why they are different.
+

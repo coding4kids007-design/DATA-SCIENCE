@@ -1,0 +1,121 @@
+Additional Practice
+
+Project 1: Student Performance & Exam Success
+
+Dataset: Student Performance Dataset (UCI)
+
+🔗 Download:
+https://archive.ics.uci.edu/ml/datasets/Student+Performance
+
+Project Goal:
+
+Understand what factors affect student final grades.
+
+Tasks:
+
+Clean categorical data (gender, parental education, internet access)
+Convert grades into:
+Pass (1) / Fail (0)
+Analyze impact of:
+Study time
+Family support
+Absences
+Visualize:
+Bar plots
+Density plots
+ 
+
+Project 2: House Prices & Feature Importance
+
+Dataset: Boston Housing Dataset
+
+🔗 Download:
+https://www.kaggle.com/datasets/vikrishnan/boston-house-prices
+
+Project Goal:
+
+Identify key features that influence house prices.
+
+Tasks:
+
+Handle numerical features
+Drop highly correlated columns
+Analyze:
+Rooms vs Price
+Crime rate vs Price
+Visualize:
+Scatter plots
+Correlation heatmap
+Create a simplified dataset
+ 
+
+Project 3: Titanic Survival Factors
+
+Dataset: Titanic Dataset
+
+🔗 Download:
+https://www.kaggle.com/c/titanic/data
+
+Project Goal:
+
+Find out who had better survival chances.
+
+Tasks:
+
+Clean missing Age and Embarked values
+Convert gender and class to numeric
+Analyze survival based on:
+Gender
+Passenger class
+Family size
+Visualize:
+Bar plots
+Stacked plots
+ 
+
+Project 4: Heart Disease Risk Analysis
+
+Dataset: Heart Disease Dataset (UCI)
+
+🔗 Download:
+https://archive.ics.uci.edu/ml/datasets/Heart+Disease
+
+Project Goal:
+
+Understand risk factors for heart disease.
+
+Tasks:
+
+Handle missing values
+Convert categorical features
+Analyze:
+Age vs Disease
+Cholesterol vs Disease
+Gender vs Disease
+Visualize:
+Box plots
+Density plots
+ 
+
+Project 5: Uber Ride Demand Analysis
+
+Dataset: Uber Pickups Dataset
+
+🔗 Download:
+https://www.kaggle.com/datasets/fivethirtyeight/uber-pickups-in-new-york-city
+
+Project Goal:
+
+Analyze ride demand patterns.
+
+Tasks:
+
+Convert timestamps to datetime
+Extract:
+Hour
+Day
+Month
+Analyze busiest times
+Visualize:
+Line plots
+Heatmaps

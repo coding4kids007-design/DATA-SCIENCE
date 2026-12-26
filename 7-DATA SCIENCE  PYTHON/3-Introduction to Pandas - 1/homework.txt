@@ -1,0 +1,160 @@
+Additional Practice
+
+Practice 1: Student Result Analyzer
+
+Concept Focus: Rows, columns, basic Pandas utilities
+
+Task:
+
+Create a dataset with:
+
+Name, Maths, Science, English
+
+Add at least 6 students
+
+Calculate:
+
+Average marks per student
+
+Highest score in each subject
+
+Display students scoring above 75 in Maths
+
+ 
+
+Practice 2: City Weather Data Explorer
+
+Concept Focus: Dataset creation + column operations
+
+Task:
+
+Create a dataset with:
+
+City, Temperature, Humidity, Rainfall
+
+Add 5 cities
+
+Find:
+
+Hottest city
+
+Average rainfall
+
+Filter cities with temperature > 30
+
+ 
+
+Practice  3: Online Shopping Orders
+
+Concept Focus: Conditional row selection
+
+Task:
+
+Create a dataset with:
+
+OrderID, CustomerName, Category, Price
+
+Add 8 orders
+
+Display:
+
+Orders with price above 1000
+
+Orders belonging to Electronics
+
+Orders that are Electronics AND price > 1500
+
+ 
+
+Practice  4: School Attendance Tracker
+
+Concept Focus: Why Pandas (aggregation without loops)
+
+Task:
+
+Create a dataset with:
+
+StudentName, Class, DaysPresent
+
+Add 7 students
+
+Calculate:
+
+Average attendance
+
+Students with attendance below 75%
+
+Count students per class
+
+ 
+
+Practice  5: Titanic Mini Investigation
+
+Concept Focus: Real dataset + conditional selection
+
+Task:
+
+Load the Titanic dataset
+
+Answer all the below questions:
+
+How many passengers were above 60?
+
+How many females travelled in 1st class?
+
+Average fare for 3rd class passengers
+
+How many children (Age < 12) survived?
+
+Practice  6: Titanic Investigation (Challenging)
+
+Task:
+Load the Titanic dataset (titanic.csv) and answer the following questions:
+
+Age Analysis
+
+How many passengers were above 60?
+
+How many passengers were children (<12) and survived?
+
+What is the average age of passengers in each Pclass?
+
+Gender & Class Analysis
+
+How many females travelled in 1st class?
+
+How many males travelled in 3rd class and survived?
+
+Fare & Survival Analysis
+
+What is the average fare per Pclass?
+
+What is the highest fare paid among survivors?
+
+Create a new column FareCategory:
+
+Fare < 20 → "Low"
+
+Fare 20–50 → "Medium"
+
+Fare > 50 → "High"
+
+Count how many passengers fall into each FareCategory.
+
+Combined Conditional Filtering
+
+Find passengers who are:
+
+Female, Pclass = 1, and Age > 50
+
+Find passengers who are children (<12) AND Pclass = 3 AND survived
+
+Group-based Insights
+
+Group passengers by Pclass and Sex to find:
+
+Average Age
+
+Total survivors
+
+Average Fare
